@@ -1,0 +1,8 @@
+{
+  "name": "DocuManage Pro",
+  "description": "Hệ thống quản lý công văn và văn bản chuyên nghiệp, tích hợp Dashboard báo cáo và quản lý chi tiết hồ sơ với giao diện mobile-first.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
